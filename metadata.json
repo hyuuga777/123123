@@ -1,0 +1,5 @@
+{
+  "name": "CyberExtract",
+  "description": "Neural Lead Extraction & Database Interface with futuristic cyberpunk UI.",
+  "requestFramePermissions": ["geolocation"]
+}
